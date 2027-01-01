@@ -31,7 +31,7 @@ flowchart TD
     Import["Import file<br/>XLSX, CSV or TXT"] --> Editor
     Editor --> Validate["Validate CIN and LLPIN<br/>Flag duplicates"]
     Codes["State and company<br/>type codes"] -.-> Validate
-    Validate --> Results["Review results and errors<br/>Search and filter"]
+    Validate --> Results["Review results<br/>Search, filter and inspect errors"]
     Results --> Copy["Copy invalid entries"]
     Results --> Export["Export results<br/>Excel or CSV"]
 
